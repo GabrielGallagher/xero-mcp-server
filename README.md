@@ -91,6 +91,18 @@ In this case, use the following configuration:
 
 NOTE: The `XERO_CLIENT_BEARER_TOKEN` will take precedence over the `XERO_CLIENT_ID` if defined.
 
+### Read-only mode (recommended)
+
+Set `XERO_READONLY=true` to disable create/update/delete tools. This prevents the MCP
+server from exposing write operations to the client.
+
+```bash
+XERO_READONLY=true
+```
+
+Note: Xero OAuth scopes are not strictly read-only for all endpoints, so this is
+tool-level enforcement rather than scope-level enforcement.
+
 ### Available MCP Commands
 
 - `list-accounts`: Retrieve a list of accounts
